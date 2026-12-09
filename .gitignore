@@ -1,0 +1,31 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated decks (rebuilt by running the notebooks)
+demo_deck/
+planning_deck/
+test_deck/
+
+# Third-party reveal.js clone (Quarto bundles its own reveal.js)
+reveal.js/
+
+# Early experiments, kept locally only
+ExploringPPTX.ipynb
+ExportingPPTX2.ipynb
+JupyterRise.ipynb
+PythonRevealJS.ipynb
+SubprocessHTTP.ipynb
+WebServerRunning.ipynb
+testingSimpleRevealCell.ipynb
+testingSimpleRevealCell2.ipynb
+SlideWithPicture.py
+presentationcreation.py
+data.dat
+test.png
+*.pptx
+
+# Local tool settings
+.claude/
+.jupyter/

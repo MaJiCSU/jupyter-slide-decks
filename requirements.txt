@@ -1,0 +1,4 @@
+pandas
+matplotlib
+pyyaml
+jupyter-server-proxy  # in-cell previews in JupyterLab

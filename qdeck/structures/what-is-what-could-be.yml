@@ -1,0 +1,28 @@
+title: What is vs what could be
+purposes: [believe]
+minutes: [10, 45]
+audience: large
+summary: Alternate between today's reality and a better future, ending with a call to action.
+why: The contrast between the two creates the tension that makes people want to change.
+sections:
+  - key: what-is
+    title: What is
+    role: attention
+    prompt: >
+      The current reality for the audience.
+  - key: could-be
+    title: What could be
+    role: benefit
+    prompt: >
+      The better future.
+  - key: what-is-2
+    title: What is (deeper)
+    prompt: The cost of staying where we are, with evidence.
+  - key: could-be-2
+    title: What could be (concrete)
+    prompt: What the future looks like in practice, with an example.
+  - key: new-bliss
+    title: The new world
+    role: ask
+    prompt: >
+      The call to action and the reward.

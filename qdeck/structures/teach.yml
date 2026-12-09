@@ -1,0 +1,25 @@
+title: Teach (why, idea, example, practice, recap)
+purposes: [learn]
+minutes: [10, 60]
+audience: any
+summary: Build understanding step by step and check it landed.
+why: People learn when they know why it matters, see a worked example, and try it themselves.
+sections:
+  - key: why
+    title: Why this matters
+    role: benefit
+    prompt: >
+      What the audience will be able to do afterwards, and why they'll need it.
+  - key: core-idea
+    title: The core idea
+    prompt: The one concept everything else hangs on, in plain words and a picture.
+  - key: example
+    title: Worked example
+    prompt: A real example, step by step.
+  - key: practice
+    title: Try it
+    prompt: A short exercise or question for the audience.
+  - key: recap
+    title: Recap
+    role: ask
+    prompt: Three things to remember, and where to find more.

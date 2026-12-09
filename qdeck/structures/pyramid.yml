@@ -1,0 +1,26 @@
+title: Pyramid (main message, then supporting points)
+purposes: [know, decide]
+minutes: [5, 60]
+audience: any
+read: true
+summary: One main message, three supporting points, detail underneath. Good for project reports.
+why: Readers get the point from the top slide and dig only as deep as they need.
+sections:
+  - key: key-message
+    title: Key message
+    role: answer
+    prompt: >
+      The single sentence the audience should remember.
+  - key: point-1
+    title: Supporting point 1
+    prompt: The first supporting point as a full-sentence headline, with one piece of evidence.
+  - key: point-2
+    title: Supporting point 2
+    prompt: The second supporting point. Points should not overlap.
+  - key: point-3
+    title: Supporting point 3
+    prompt: The third supporting point. Together they should fully support the key message.
+  - key: next
+    title: Next steps
+    role: ask
+    prompt: What happens next and what you need, if anything.

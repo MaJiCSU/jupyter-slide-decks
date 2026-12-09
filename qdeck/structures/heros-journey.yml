@@ -1,0 +1,33 @@
+title: Hero's Journey
+purposes: [believe, act]
+minutes: [15, 60]
+audience: large
+summary: A narrative arc for keynotes. The audience (not you) is the hero.
+why: Stories are remembered. The audience sees themselves in the hero and the journey.
+sections:
+  - key: ordinary-world
+    title: The ordinary world
+    prompt: How things are today for the audience. Familiar, maybe comfortable.
+  - key: call
+    title: The call
+    role: attention
+    prompt: >
+      The change or challenge that makes staying put impossible.
+  - key: obstacles
+    title: Trials
+    prompt: What makes it hard. Be honest about the obstacles.
+  - key: guide
+    title: The guide
+    role: credibility
+    prompt: >
+      The insight, tool or team that helps (you are the guide, not the hero).
+  - key: transformation
+    title: Transformation
+    role: benefit
+    prompt: >
+      What the world looks like after.
+  - key: return
+    title: The return
+    role: ask
+    prompt: >
+      What the audience should do to start their own journey.

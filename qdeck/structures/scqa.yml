@@ -1,0 +1,36 @@
+title: SCQA (Situation, Complication, Question, Answer)
+purposes: [decide, act, believe]
+minutes: [5, 30]
+audience: any
+summary: A short story that leads to a recommendation. The classic consulting structure.
+why: The audience agrees with the situation, feels the complication, and so wants the answer.
+sections:
+  - key: situation
+    title: Situation
+    prompt: >
+      What the audience already knows and agrees with. No news here: this sets
+      common ground in one slide.
+  - key: complication
+    title: Complication
+    role: attention
+    prompt: >
+      What changed or went wrong, and why it can't be ignored.
+  - key: question
+    title: Question
+    prompt: >
+      The question this raises, phrased the way the audience would ask it.
+  - key: answer
+    title: Answer
+    role: answer
+    prompt: >
+      Your recommendation in one sentence, with the main evidence.
+  - key: options
+    title: Options considered
+    prompt: >
+      Two or three options with the trade-offs, so the decision feels informed.
+      Detail goes in reader notes.
+  - key: ask
+    title: The decision we need
+    role: ask
+    prompt: >
+      Exactly what you need from the audience, today.

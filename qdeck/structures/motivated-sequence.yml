@@ -1,0 +1,29 @@
+title: Monroe's Motivated Sequence
+purposes: [act, believe]
+minutes: [10, 45]
+audience: large
+summary: A persuasive five-step sequence for asking a wide audience to act.
+why: It builds a need before offering the answer, then helps people picture the result.
+sections:
+  - key: attention
+    title: Attention
+    role: attention
+    prompt: >
+      A story, striking number or question that matters to the audience.
+  - key: need
+    title: Need
+    prompt: The problem, shown with evidence, and why it affects them.
+  - key: satisfaction
+    title: Satisfaction
+    role: answer
+    prompt: Your solution and how it addresses the need.
+  - key: visualisation
+    title: Visualisation
+    role: benefit
+    prompt: >
+      Paint the future with the solution (and without it).
+  - key: action
+    title: Action
+    role: ask
+    prompt: >
+      The specific next step for the audience.

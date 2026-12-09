@@ -1,0 +1,30 @@
+title: Problem / Solution / Action
+purposes: [act, contribute]
+minutes: [5, 30]
+audience: any
+summary: Name a problem, show it can be solved, then ask people to do their part.
+why: People act when the problem feels real and the action feels small and clear.
+sections:
+  - key: problem
+    title: The problem
+    role: attention
+    prompt: >
+      The problem in terms the audience feels: cost, time, risk, frustration.
+  - key: cost
+    title: Why it matters
+    prompt: What happens if nothing changes. One concrete example beats a list.
+  - key: solution
+    title: The solution
+    role: benefit
+    prompt: >
+      How it gets solved and what the audience gains.
+  - key: proof
+    title: Why it will work
+    role: credibility
+    prompt: >
+      Evidence, pilot results or precedent.
+  - key: action
+    title: What we need from you
+    role: ask
+    prompt: >
+      One specific action, with a date. Make it easy to say yes.

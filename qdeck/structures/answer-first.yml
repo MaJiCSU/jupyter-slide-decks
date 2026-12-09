@@ -1,0 +1,27 @@
+title: Answer first (recommendation, then reasons)
+purposes: [decide]
+minutes: [3, 15]
+audience: small
+summary: Lead with the recommendation, then back it up. For busy senior deciders.
+why: Senior deciders want the answer up front and will ask for the detail they need.
+sections:
+  - key: recommendation
+    title: Recommendation
+    role: answer
+    prompt: >
+      The decision you want, and its cost or impact, in one sentence.
+  - key: reason-1
+    title: Reason 1
+    prompt: The strongest reason, with its evidence (one chart or number).
+  - key: reason-2
+    title: Reason 2
+    prompt: The second reason. Two or three reasons in total is plenty.
+  - key: risks
+    title: Risks and alternatives
+    prompt: >
+      What could go wrong and what else was considered. Answer the objection
+      the audience is most likely to raise.
+  - key: ask
+    title: Decision needed
+    role: ask
+    prompt: What you need decided, by whom, and by when.

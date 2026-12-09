@@ -1,0 +1,23 @@
+title: What / So what / Now what
+purposes: [know, act]
+minutes: [3, 20]
+audience: any
+summary: Three beats for a progress update. Fast to write, easy to follow.
+why: Updates fail when they list activity without saying why it matters or what happens next.
+sections:
+  - key: what
+    title: What's new
+    prompt: >
+      The one or two changes since the audience last heard. State results,
+      not activity ("Pilot hit 92% accuracy", not "We worked on the pilot").
+  - key: so-what
+    title: So what
+    role: benefit
+    prompt: >
+      Why it matters to the audience: the effect on their plans, risks or costs.
+  - key: now-what
+    title: Now what
+    role: ask
+    prompt: >
+      Next steps with owners and dates, anything you need from the audience,
+      and when they'll hear next.

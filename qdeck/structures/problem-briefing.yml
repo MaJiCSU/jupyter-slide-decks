@@ -1,0 +1,27 @@
+title: Problem-solving briefing
+purposes: [contribute]
+minutes: [5, 20]
+audience: small
+summary: Give a group exactly what it needs to start working on a problem.
+why: Good briefings define the problem tightly and ask specific questions, not "any thoughts?".
+sections:
+  - key: context
+    title: Context
+    prompt: The background the audience needs, and no more.
+  - key: problem
+    title: The problem
+    role: attention
+    prompt: >
+      The problem stated precisely, ideally as a question ("How might we...?").
+  - key: known
+    title: What we know and don't
+    prompt: Facts, data, and the open unknowns. Mark which is which.
+  - key: constraints
+    title: Constraints
+    prompt: Budget, time, rules, and anything already ruled out.
+  - key: questions
+    title: Questions for you
+    role: ask
+    prompt: >
+      Two or three specific questions you want the audience to work on, and how
+      and when to respond.
