@@ -4,6 +4,8 @@ Build a presentation one slide at a time from a working notebook, preview each
 slide in the cell, and render the whole deck to **reveal.js** (HTML) and
 **PowerPoint** (pptx) from the same source.
 
+**Note:** This project was made with Claude Code and has not been exhaustively checked by human hand as yet.
+
 ```python
 from qdeck import Deck
 
